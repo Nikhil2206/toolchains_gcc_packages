@@ -38,6 +38,8 @@ All configs enable C++ support and build a static toolchain.
 ## Repository Layout
 
 - `build.sh`: main build and packaging entrypoint.
+- `build_libacl.sh`: builds libacl with the new toolchain and installs it, static and shared, into the sysroot.
+  Only the library, its headers and the license texts are installed.
 - `docker_build_and_run.sh`: recommended wrapper for local and CI builds.
 - `Dockerfile`: reproducible build environment for Crosstool-NG.
 - `configs/`: one Crosstool-NG defconfig per supported target/GCC combination.

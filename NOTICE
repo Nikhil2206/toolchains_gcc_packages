@@ -41,6 +41,7 @@ projects. Their license texts are bundled inside each archive under
 | ISL           | MIT            | https://libisl.sourceforge.io |
 | zlib          | Zlib           | https://zlib.net |
 | zstd          | BSD-3-Clause AND GPL-2.0-only | https://github.com/facebook/zstd |
+| libacl        | LGPL-2.1-or-later | https://savannah.nongnu.org/projects/acl |
 | crosstool-NG  | GPL-2.0-only   | https://crosstool-ng.github.io |
 
 Most of these components are unmodified upstream releases. The following
