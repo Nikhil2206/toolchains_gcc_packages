@@ -44,6 +44,9 @@ export CT_PREFIX="${PWD}/output/${TARGET_TRIPLET}_gcc${GCC}"
 DEFCONFIG=configs/${TARGET_TRIPLET}_gcc${GCC} ct-ng defconfig
 ct-ng -j$(nproc) build
 
+TARGET_TRIPLET="${TARGET_TRIPLET}" ./build_libacl.sh
+TARGET_TRIPLET="${TARGET_TRIPLET}" ./build_libcap.sh
+
 ###############################################################################
 #
 # Package
